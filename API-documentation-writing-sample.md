@@ -16,4 +16,37 @@ Welcome to the API-documentation_writing_sample wiki!
 1. Make sure that the API secret key shown on the page as below.
 `sk_test_51R52OYC8RIiU7hI1eew7v7ZD6MgQRtpgNhutNLBD11wbsh5svA4367KFZR03Or0uMAyszvlo67FSGNrNT0GonlAZ0068Bokn2F`
 1. Copy the secret key and paste it in the bearer token to authenticate.
-
+# Login API
+## Endpoint:
+`POST /api/v1/auth/login`
+## Request:
+### Headers:
+`Content-Type: application/json
+Authorization: Bearer <token> (if required)`
+### Body:
+`{
+  "email": "user@example.com",
+  "password": "P@ssw0rd"
+}`
+# Response:
+## Success Response:
+> ****Status Code:**** 200 OK
+## Body:
+`{
+  "status": "success",
+  "message": "Login successful",
+  "data": {
+    "user_id": 12345,
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI..."
+  }
+}
+`
+## Error Responses:
+* Invalid Credentials:
+> **Status Code:** 401 Unauthorized
+## Body:
+`{
+  "status": "error",
+  "message": "Invalid email or password"
+}
+`
