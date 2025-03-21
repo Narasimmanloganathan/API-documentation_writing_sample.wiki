@@ -50,7 +50,7 @@ Authorization: Bearer <token> (if required)`
   "message": "Invalid email or password"
 }
 `
-*Missing Fields:
+* Missing Fields:
 > **Status Code:** 400 Bad Request
 ## Body:
 `{
