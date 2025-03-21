@@ -8,4 +8,12 @@ Welcome to the API-documentation_writing_sample wiki!
 
 # How to connect this API:
 > This API uses [API keys](https://docs.stripe.com/keys) to authenticate requests. You can view and manage your API keys in [the Stripe Dashboard](https://dashboard.stripe.com/login?redirect=/apikeys).
-> Test mode secret keys have the prefix sk_test_ and live mode secret keys have the prefix sk_live_. Alternatively, you can use [restricted API keys](https://docs.stripe.com/keys#limit-access) for granular permissions
+> Test mode secret keys have the prefix sk_test_ and live mode secret keys have the prefix sk_live_. Alternatively, you can use [restricted API keys](https://docs.stripe.com/keys#limit-access) for granular permissions.
+# How to authenticate to the stripe API:
+1. Go the stripe website: https://stripe.com
+1. Sign up to get the api keys.
+1. On the search bar type api keys and enter.
+1. Make sure that the API secret key shown on the page as below.
+`sk_test_51R52OYC8RIiU7hI1eew7v7ZD6MgQRtpgNhutNLBD11wbsh5svA4367KFZR03Or0uMAyszvlo67FSGNrNT0GonlAZ0068Bokn2F`
+1. Copy the secret key and paste it in the bearer token to authenticate.
+
